@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Admin RFX</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>:root{--b:#0b2a7a;--m:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--b);background:#eef4ff}
+.w{max-width:520px;margin:auto;padding:16px}
+.c{background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border:1px solid #fff;border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:0 8px 28px rgba(11,42,122,.12)}
+h1,h2,h3,p{margin:0}h2{font-size:18px;margin-bottom:12px}
+.hd{display:flex;align-items:center;gap:12px}.hd img.l{width:130px}.hd>div{min-width:0;flex:1}.hd img.f{width:118px;flex:none;margin-left:auto;filter:drop-shadow(0 4px 8px rgba(11,42,122,.25))}
+.t{font-size:12px;opacity:.75}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--m),var(--b));border:0;border-radius:14px;padding:13px;font:600 15px Poppins,sans-serif;cursor:pointer}
+.btn.o{background:#fff;color:var(--b);border:2px solid var(--m)}
+.row{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--b);padding:12px;border-radius:14px;background:#fff;margin-bottom:8px;border:1px solid #dbe6ff}
+.row b{display:block;font-size:14px}.row span{font-size:12px;opacity:.7}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cat{text-decoration:none;color:var(--b);background:#fff;border:1px solid #dbe6ff;border-radius:16px;padding:20px 8px;text-align:center;font-weight:700;font-size:14px}
+.promo{background:linear-gradient(135deg,var(--m),var(--b));color:#fff}
+.code{background:#fff;color:var(--b);border-radius:12px;padding:10px;text-align:center;font-weight:800;letter-spacing:1px;margin:10px 0}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+input[type=text],input[type=tel],input[type=number]{width:100%;padding:12px;border:1.5px solid #c9d8ff;border-radius:12px;font:500 15px Poppins,sans-serif;color:var(--b)}
+.tot{display:flex;justify-content:space-between;background:#eaf1ff;border-radius:12px;padding:12px;margin:14px 0;font-weight:700}
+.st{display:flex;gap:8px}.st button{width:46px;border:0;border-radius:12px;background:var(--m);color:#fff;font-size:20px}
+.ch{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ch button,.tab{border:1.5px solid #c9d8ff;background:#fff;color:var(--b);border-radius:20px;padding:6px 12px;font:600 12px Poppins,sans-serif}
+.tab{flex:1;border-radius:12px;padding:10px}.on{background:var(--m)!important;color:#fff!important}
+.opt{display:flex;gap:8px}.opt label{flex:1;margin:0;border:1.5px solid #c9d8ff;border-radius:14px;padding:12px;background:#fff;text-align:center;cursor:pointer}
+.opt input{display:none}.opt input:checked+div{color:var(--m)}.opt label:has(input:checked){border-color:var(--m);background:#eaf1ff}
+.err{color:#c0262d;font-size:12px;margin-top:8px;min-height:16px}
+.back{display:inline-block;margin-bottom:10px;color:var(--b);font-size:13px;text-decoration:none;font-weight:600}
+.qr{width:240px;max-width:100%;display:block;margin:10px auto;border-radius:14px}
+.num{font-size:22px;font-weight:800;text-align:center;margin:12px 0}
+footer{text-align:center;font-size:12px;opacity:.8;padding:10px 0 24px}footer a{color:var(--b);margin:0 6px}
+[hidden]{display:none!important}.od{background:#fff;border:1px solid #dbe6ff;border-radius:14px;padding:12px;margin-bottom:10px;font-size:13px}.od .r{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}.od select{border:1.5px solid #c9d8ff;border-radius:10px;padding:6px 8px;font:600 13px Poppins,sans-serif;color:var(--b);background:#fff}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.st div{background:#fff;border:1px solid #dbe6ff;border-radius:12px;padding:10px}.st b{display:block;font-size:18px}.st span{font-size:11px;opacity:.7}.fl{display:flex;gap:8px;margin-bottom:12px}.fl select,.fl input{flex:1;min-width:0;padding:10px;border:1.5px solid #c9d8ff;border-radius:12px;font:500 14px Poppins,sans-serif;color:var(--b);background:#fff}
+.bd{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;color:#fff;background:#6b7a99}.bd.menunggu{background:#eab308}.bd.diproses{background:#1d4ed8}.bd.selesai{background:#16a34a}.bd.dibatalkan{background:#dc2626}
+.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs button{flex:1;padding:11px;border:1.5px solid #c9d8ff;border-radius:12px;background:#fff;color:var(--b);font:600 14px Poppins,sans-serif}.tabs button.on{background:var(--m);color:#fff;border-color:var(--m)}
+.dg{background:#dc2626!important;color:#fff!important;border:0!important}.c select,.c input[type=date]{width:100%;padding:12px;border:1.5px solid #c9d8ff;border-radius:12px;font:500 15px Poppins,sans-serif;color:var(--b);background:#fff}.ck3{display:flex;align-items:center;gap:8px;font-weight:500!important}.ck3 input{width:18px;height:18px}</style></head><body><div class="w">
+<div id="lg" class="c"><h2>Admin RFX.STORE</h2><label>Email</label><input type="text" id="em" autocomplete="username"><label>Password</label><input type="password" id="pw" autocomplete="current-password" style="width:100%;padding:12px;border:1.5px solid #c9d8ff;border-radius:12px;font:500 15px Poppins,sans-serif">
+<div class="err" id="le"></div><button class="btn" id="lb">Masuk</button></div>
+<div id="ap" hidden><div class="c" style="display:flex;justify-content:space-between;align-items:center"><b>Admin RFX.STORE</b><button class="btn" style="width:auto;padding:8px 14px;font-size:13px" id="lo">Keluar</button></div>
+<div class="tabs"><button id="t1" class="on">Pesanan</button><button id="t2">Kupon</button></div>
+<div id="p1"><div class="st" id="st"></div><div class="fl"><select id="fs"><option value="">Semua status</option><option value="menunggu">Menunggu</option><option value="diproses">Diproses</option><option value="selesai">Selesai</option><option value="dibatalkan">Dibatalkan</option></select><input type="text" id="fq" placeholder="Cari username / kode"></div>
+<button class="btn dg" id="da" hidden style="margin-bottom:12px"></button><div id="ls"></div><p class="t" style="text-align:center" id="nt"></p></div>
+<div id="p2" hidden><div class="c"><h2 id="kt">Tambah kupon</h2>
+<label>Kode kupon</label><input type="text" id="kcode" placeholder="Contoh: HEMAT5" autocapitalize="characters" autocomplete="off">
+<label>Jenis</label><select id="ktype"><option value="persen">Diskon persen (%)</option><option value="potongan">Potongan rupiah (Rp)</option></select>
+<label id="kvl">Besar diskon (%) — 1 sampai 90</label><input type="number" id="kval" min="1" inputmode="numeric">
+<label>Berlaku untuk</label><select id="kfor"><option value="semua">Robux dan Verifikasi</option><option value="robux">Robux saja</option><option value="verif">Verifikasi saja</option></select>
+<label>Berlaku sampai (kosongkan = tanpa batas)</label><input type="date" id="kexp">
+<label>Batas jumlah pemakai (kosongkan = tanpa batas)</label><input type="number" id="kmax" min="1" inputmode="numeric">
+<label class="ck3"><input type="checkbox" id="kper"> Satu username Roblox hanya bisa pakai sekali</label>
+<label class="ck3"><input type="checkbox" id="kact" checked> Kupon aktif</label>
+<div class="err" id="ke"></div><button class="btn" id="ks">Simpan kupon</button><button class="btn o" id="kc" style="margin-top:8px" hidden>Batal ubah</button></div>
+<div id="kl"></div></div></div></div>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,doc,collection,query,orderBy,limit,onSnapshot,writeBatch,setDoc,deleteDoc,increment,Timestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const AD="gugKlfp577QR3H8Bu9QYbFN3LuB3",app=initializeApp({apiKey:"AIzaSyBzfkF2SMbsDl7pI4NN2mKKFclKt22Zn2s",authDomain:"rfx-official-566fd.firebaseapp.com",projectId:"rfx-official-566fd",storageBucket:"rfx-official-566fd.firebasestorage.app",messagingSenderId:"933860816744",appId:"1:933860816744:web:869fa006831278251908dd"}),au=getAuth(app),db=getFirestore(app),$=i=>document.getElementById(i);
+let L=[],C=[],u1=null,u2=null,ed=null;const SB=['menunggu','diproses','selesai','dibatalkan'],rp=n=>'Rp'+Number(n).toLocaleString('id-ID');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+$('lb').onclick=async()=>{$('le').textContent='';try{await signInWithEmailAndPassword(au,$('em').value.trim(),$('pw').value)}catch(e){$('le').textContent='Email atau password salah.'}};
+$('pw').addEventListener('keydown',e=>{if(e.key=='Enter')$('lb').click()});
+$('lo').onclick=()=>signOut(au);
+$('t1').onclick=()=>tab(1);$('t2').onclick=()=>tab(2);
+function tab(n){$('p1').hidden=n!=1;$('p2').hidden=n!=2;$('t1').classList.toggle('on',n==1);$('t2').classList.toggle('on',n==2)}
+onAuthStateChanged(au,u=>{if(u1){u1();u1=null}if(u2){u2();u2=null}
+if(!u){$('lg').hidden=false;$('ap').hidden=true;return}
+if(u.uid!==AD){$('le').textContent='Akun ini bukan admin.';signOut(au);return}
+$('lg').hidden=true;$('ap').hidden=false;
+u1=onSnapshot(query(collection(db,'orders'),orderBy('createdAt','desc'),limit(200)),s=>{L=s.docs.map(d=>d.data());draw()},e=>{$('nt').textContent='Gagal memuat pesanan. Cek aturan Firestore.'});
+u2=onSnapshot(collection(db,'coupons'),s=>{C=s.docs.map(d=>d.data());drawK()},e=>{$('kl').textContent='Gagal memuat kupon. Cek aturan Firestore.'})});
+function wl(n){n=String(n).replace(/\D/g,'');if(n.startsWith('0'))n='62'+n.slice(1);return 'https://wa.me/'+n}
+async function delOrders(list){const cm=new Set(C.map(c=>c.code));
+for(let i=0;i<list.length;i+=100){const b=writeBatch(db);
+list.slice(i,i+100).forEach(d=>{b.delete(doc(db,'orders',d.code));b.delete(doc(db,'pub',d.usernameLower,'o',d.code));
+if(d.kupon&&cm.has(d.kupon)){b.update(doc(db,'coupons',d.kupon),{used:increment(-1)});b.delete(doc(db,'coupons',d.kupon,'by',d.usernameLower))}});
+await b.commit()}}
+function draw(){const f=$('fs').value,q=$('fq').value.trim().toLowerCase(),a=L.filter(d=>(!f||d.status==f)&&(!q||(d.usernameLower||'').includes(q)||(d.code||'').toLowerCase().includes(q)));
+const c=k=>L.filter(d=>d.status==k).length,sl=L.filter(d=>d.status=='selesai');
+const rb=sl.filter(d=>d.type=='robux').reduce((x,d)=>x+d.qty,0),pd=sl.reduce((x,d)=>x+d.price,0);
+$('st').textContent='';[['Total pesanan',L.length],['Menunggu',c('menunggu')],['Diproses',c('diproses')],['Selesai',c('selesai')],['Robux terjual (selesai)',rb],['Pendapatan (selesai)',rp(pd)]].forEach(([k,v])=>{const e=el('div'),b=el('b',0,v),s=el('span',0,k);e.append(b,s);$('st').appendChild(e)});
+const bl=L.filter(d=>d.status=='dibatalkan'),da=$('da');da.hidden=!bl.length;da.textContent='Hapus semua yang dibatalkan ('+bl.length+')';
+da.onclick=async()=>{if(!confirm('Hapus '+bl.length+' pesanan berstatus dibatalkan? Ini permanen dan tidak bisa dikembalikan. Jatah kupon yang terpakai dikembalikan otomatis.'))return;da.disabled=true;try{await delOrders(bl)}catch(x){alert('Gagal menghapus. Coba lagi.')}da.disabled=false};
+const ls=$('ls');ls.textContent='';a.forEach(d=>{const e=el('div','od');
+const r1=el('div','r'),cd=el('b',0,d.code),bd=el('span','bd '+d.status,d.status);r1.append(cd,bd);
+const i1=el('div',0,(d.type=='robux'?'Robux '+d.qty:'Verifikasi '+d.jenis)+' • '+rp(d.price));
+const i2=el('div',0,'Username: '+d.username);
+const i3=el('div');const w=el('a',0,d.wa);w.href=wl(d.wa);w.target='_blank';w.style.color='var(--b)';i3.append('WhatsApp: ',w);
+const tm=d.createdAt&&d.createdAt.toDate?d.createdAt.toDate().toLocaleString('id-ID',{dateStyle:'short',timeStyle:'short'}):'';const i4=el('div','t',tm);
+e.append(r1,i1,i2,i3);if(d.kupon)e.append(el('div',0,'Kupon: '+d.kupon+(d.hargaNormal?' (harga normal '+rp(d.hargaNormal)+')':'')));e.append(i4);
+const sel=el('select');SB.forEach(k=>{const o=el('option',0,k);o.value=k;if(k==d.status)o.selected=true;sel.appendChild(o)});
+sel.onchange=async()=>{sel.disabled=true;try{const b=writeBatch(db);b.set(doc(db,'orders',d.code),{status:sel.value},{merge:true});b.set(doc(db,'pub',d.usernameLower,'o',d.code),{status:sel.value},{merge:true});await b.commit()}catch(x){alert('Gagal mengubah status. Coba lagi.');sel.value=d.status}sel.disabled=false};
+const r2=el('div');r2.style.cssText='margin-top:8px;display:flex;gap:8px;align-items:center';r2.appendChild(sel);
+if(d.status=='dibatalkan'){const h=el('button','btn dg','Hapus');h.style.cssText='width:auto;padding:7px 14px;font-size:13px';h.onclick=async()=>{if(!confirm('Hapus pesanan '+d.code+'? Ini permanen.'+(d.kupon?' Jatah kupon '+d.kupon+' dikembalikan.':'')))return;h.disabled=true;try{await delOrders([d])}catch(x){alert('Gagal menghapus. Coba lagi.');h.disabled=false}};r2.appendChild(h)}
+e.appendChild(r2);ls.appendChild(e)});
+$('nt').textContent=a.length?'':'Belum ada pesanan.'}
+$('fs').onchange=draw;$('fq').oninput=draw;
+function fm(c){return (c.type=='persen'?c.value+'%':rp(c.value))+' • '+(c.appliesTo=='semua'?'Robux & Verifikasi':c.appliesTo=='robux'?'Robux':'Verifikasi')+' • sampai '+(c.expires&&c.expires.toDate?c.expires.toDate().toLocaleDateString('id-ID'):'tanpa batas')+' • dipakai '+c.used+'/'+(c.maxUse==null?'∞':c.maxUse)+(c.perUser?' • 1x per username':'')}
+function drawK(){const k=$('kl');k.textContent='';[...C].sort((a,b)=>a.code<b.code?-1:1).forEach(c=>{const e=el('div','od'),r=el('div','r');r.append(el('b',0,c.code),el('span','bd '+(c.active?'selesai':'dibatalkan'),c.active?'aktif':'nonaktif'));
+const b=el('div',0,fm(c));const a=el('div');a.style.cssText='margin-top:8px;display:flex;gap:8px;flex-wrap:wrap';
+const mk=(t,f,cl)=>{const x=el('button','btn '+(cl||'o'),t);x.style.cssText='width:auto;padding:7px 14px;font-size:13px';x.onclick=f;a.appendChild(x)};
+mk('Ubah',()=>editK(c));mk(c.active?'Nonaktifkan':'Aktifkan',async()=>{try{await setDoc(doc(db,'coupons',c.code),{active:!c.active},{merge:true})}catch(x){alert('Gagal. Coba lagi.')}});
+mk('Hapus',async()=>{if(!confirm('Hapus kupon '+c.code+'? Pesanan lama tetap tersimpan.'))return;try{await deleteDoc(doc(db,'coupons',c.code))}catch(x){alert('Gagal menghapus. Coba lagi.')}},'dg');
+e.append(r,b,a);k.appendChild(e)});if(!C.length)k.appendChild(el('p','t','Belum ada kupon.'))}
+const ty=()=>{$('kvl').textContent=$('ktype').value=='persen'?'Besar diskon (%) — 1 sampai 90':'Besar potongan (Rp)'};$('ktype').onchange=ty;
+function clr(){ed=null;['kcode','kval','kexp','kmax'].forEach(i=>$(i).value='');$('kcode').disabled=false;$('ktype').value='persen';$('kfor').value='semua';$('kper').checked=false;$('kact').checked=true;$('kt').textContent='Tambah kupon';$('kc').hidden=true;$('ke').textContent='';ty()}
+function editK(c){ed=c.code;$('kcode').value=c.code;$('kcode').disabled=true;$('ktype').value=c.type;$('kval').value=c.value;$('kfor').value=c.appliesTo;$('kexp').value=c.expires&&c.expires.toDate?c.expires.toDate().toISOString().slice(0,10):'';$('kmax').value=c.maxUse==null?'':c.maxUse;$('kper').checked=!!c.perUser;$('kact').checked=!!c.active;$('kt').textContent='Ubah kupon '+c.code;$('kc').hidden=false;ty();scrollTo(0,0)}
+$('kc').onclick=clr;
+$('ks').onclick=async()=>{const code=$('kcode').value.trim().toUpperCase(),type=$('ktype').value,val=+$('kval').value,mx=$('kmax').value.trim(),ex=$('kexp').value;let e='';
+if(!/^[A-Z0-9]{3,24}$/.test(code))e='Kode hanya huruf dan angka, 3–24 karakter, tanpa spasi.';
+else if(!Number.isInteger(val)||val<1)e='Isi besar diskon dengan angka bulat minimal 1.';
+else if(type=='persen'&&val>90)e='Diskon persen maksimal 90.';
+else if(mx&&(!Number.isInteger(+mx)||+mx<1))e='Batas pemakai harus angka bulat minimal 1.';
+else if(!ed&&C.some(c=>c.code==code))e='Kode itu sudah ada. Pakai kode lain atau ubah yang lama.';
+$('ke').textContent=e;if(e)return;
+const data={code,type,value:val,appliesTo:$('kfor').value,expires:ex?Timestamp.fromDate(new Date(ex+'T23:59:59')):null,maxUse:mx?+mx:null,perUser:$('kper').checked,active:$('kact').checked};
+if(!ed){data.used=0;data.lastOrder=''}
+$('ks').disabled=true;try{await setDoc(doc(db,'coupons',code),data,{merge:true});clr()}catch(x){$('ke').textContent='Gagal menyimpan kupon. Cek aturan Firestore.'}$('ks').disabled=false};
+ty();
+</script></body></html>
